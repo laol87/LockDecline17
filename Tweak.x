@@ -4,6 +4,10 @@
 
 // Minimal runtime declarations to avoid private header dependency issues across iOS 17.x
 @interface PHBottomBar : UIView
+- (void)ld_updateDeclineButtonVisibility;
+- (void)ld_handleDeclineTapped;
+
+
 @property (nonatomic, assign) NSInteger currentState;
 @property (nonatomic, strong, readonly) UIView *slidingButton;
 @property (nonatomic, strong, readonly) UIButton *declineButton;
