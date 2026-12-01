@@ -34,7 +34,7 @@ jobs:
 
       - name: Build Rootless Package
         env:
-          THEOS: THEOS: /Users/runner/theos
+          THEOS: /Users/runner/theos
 
           THEOS_PACKAGE_SCHEME: rootless
         run: |
