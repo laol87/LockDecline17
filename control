@@ -1,0 +1,9 @@
+Package: com.custom.lockdecline17
+Name: LockDecline17
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Minimalist, battery-friendly lock screen decline button for iOS 17 rootless.
+Maintainer: Custom
+Author: Custom
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
