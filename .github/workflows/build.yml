@@ -34,7 +34,8 @@ jobs:
 
       - name: Build Rootless Package
         env:
-          THEOS: ${{ env.HOME }}/theos
+          THEOS: THEOS: /Users/runner/theos
+
           THEOS_PACKAGE_SCHEME: rootless
         run: |
           make clean package FINALPACKAGE=1
